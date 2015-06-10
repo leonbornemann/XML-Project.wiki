@@ -10,7 +10,7 @@ Welcome to the XML-Project wiki!
 - Im Browser "http://localhost:8080/XML-Project/quiz/hello/question" aufrufen (falls 8080 als default Port gewählt würde).
 
 **Edit**
-- Alternativ als alles in Eclipse durchzuführen kann man auch einfach Tomcat starten (bei mir liegt es in C:\Program Files\Apache Software Foundation\Tomcat 7.0\bin  -> Tomcat7) und dann die gennant URL im Browser aufrufen. Trotzdem sollte das .WAR file des Projekts im webapps Verzeichnis liegen, denn sonst kann es Tomcat nicht entpacken.
+- Alternativ als alles in Eclipse durchzuführen kann man auch einfach Tomcat starten (bei mir liegt es in C:\Program Files\Apache Software Foundation\Tomcat 7.0\bin  -> Tomcat7) und dann die gennante URL im Browser aufrufen. Trotzdem sollte das .WAR file des Projekts im webapps Verzeichnis liegen, denn sonst kann es Tomcat nicht entpacken.
 
 
 
