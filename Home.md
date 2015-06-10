@@ -7,4 +7,12 @@ Welcome to the XML-Project wiki!
 - Exportieren des Projektes in \tomcat-installations-verzeichnis\webapps als .war-Datei.
 - In Eclipse: Server View öffnen und den Tomcat einstellen. Wenn der Server in der View erscheint, Doppel-klick auf den Server, es öffnet sich eine Overview. WICHTIG: Bei Server Locations, wähle "Use Tomcat installation (takes control of Tomcat installation)".
 - Starten des Servers (im Log sollte irgendwo Deploying XML-Project zu sehen sein)
-- Im Browser "http://localhost/RestTest/quiz/hello/question" aufrufen
+- Im Browser "http://localhost:8080/XML-Project/quiz/hello/question" aufrufen (falls 8080 als default Port gewählt würde).
+
+Alternativ als alles in Eclipse durchzuführen kann man auch einfach Tomcat starten (bei mir liegt es in C:\Program Files\Apache Software Foundation\Tomcat 7.0\bin  -> Tomcat7) und dann die gennant URL im Browser aufrufen.
+
+
+
+
+
+
